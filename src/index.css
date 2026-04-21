@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@layer base {
+  html.light {
+    --app-bg: #f4f4f7;
+    --foreground: #0c0c0f;
+    --muted: #64748b;
+    --sidebar-bg: rgba(255, 255, 255, 0.85);
+    --sidebar-border: #e8e8ef;
+    --header-bg: rgba(255, 255, 255, 0.72);
+    --card-bg: #ffffff;
+    --card-border: #ececf2;
+    --card-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.06);
+    --hover: rgba(15, 23, 42, 0.05);
+  }
+
+  html.dark {
+    --app-bg: #09090b;
+    --foreground: #fafafa;
+    --muted: #a1a1aa;
+    --sidebar-bg: rgba(24, 24, 27, 0.92);
+    --sidebar-border: #27272a;
+    --header-bg: rgba(9, 9, 11, 0.75);
+    --card-bg: #18181b;
+    --card-border: #27272a;
+    --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 12px 40px rgba(0, 0, 0, 0.35);
+    --hover: rgba(255, 255, 255, 0.06);
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: var(--app-bg);
+    color: var(--foreground);
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
